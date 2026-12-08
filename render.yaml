@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: brandon-dig-out
+    runtime: static
+    buildCommand: echo "Static site, no build step"
+    staticPublishPath: ./
